@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta ame="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deine Onepager-Seite</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Füge hier Link zu FontAwesome für Icons ein -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <!-- Inter Font von Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+
+
+<body id="top">
+
+    <!-- Header Section -->
+    <header id="header">
+        <div class="container">
+            <div class="logo">
+                <h1>Brandname</h1>
+                <!-- <img src="logo.svg" alt="Brandname Logo"> (So wird das SVG stattdessen eingebunden) -->
+            </div>
+
+        <!-- 1) hidden toggle -->
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+
+        <!-- 2) burger button (label toggles checkbox) -->
+        <label for="nav-toggle" class="burger" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <!-- 3) nav -->
+        <nav class="nav">
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#xx1">Xxx</a></li>
+            <li><a href="#xx2">Xxx</a></li>
+            <li><a href="#xx3">Xxx</a></li>
+            <li><a href="#login" class="login-btn">Login</a></li>
+          </ul>
+        </nav>
+
+        <!-- Optional: click on overlay closes menu (label also toggles) -->
+        <label for="nav-toggle" class="nav-overlay" aria-hidden="true"></label>
+
+      </div>
+    </header>
+
+
+
+    <!-- Main Content Section -->
+    <main>
+      
+      <!-- Hero -->
+      <section class="hero" id="home" aria-labelledby="hero-heading">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <h1 id="hero-heading">Build faster. <br>
+              Launch smarter.</h1>
+            <p class="lead">A simple, maintainable landing page template <br>
+              designed for speed, accessibility, & conversions.</p>
+          </div>
+
+       <div class="hero-visual" aria-hidden="true">
+            <img src="Form_01.png" alt="Visual Description" class="hero-image">
+       </div>
+      </section>
+
+      <!-- Features -->
+      <section id="features" class="section features" aria-labelledby="features-heading">
+        <div class="container">
+          <h2 id="features-heading">Features</h2>
+          <ul class="features-grid">
+
+            <li>
+              <i class="fas fa-bolt feature-icon"></i>
+              <h3>Fast</h3>
+              <p>Minimal CSS and no heavy JS keeps page load times low.</p>
+            </li>
+            <li>
+              <i class="fas fa-universal-access feature-icon"></i>
+              <h3>Accessible</h3>
+              <p>Semantic markup, keyboard focus states, and ARIA where needed.</p>
+            </li>
+            <li>
+              <i class="fas fa-mobile-alt feature-icon"></i>
+              <h3>Responsive</h3>
+              <p>Layouts that adapt from mobile to large screens.</p>
+            </li>
+
+          </ul>
+          
+        </div>
+      </section>
+      
+      <!-- Programm -->
+      <section id="program" class="section program" aria-labelledby="program-heading">
+        <div class="container">
+          <h2 id="program-heading">Program</h2>
+
+          <div class="program-day">
+            <div class="program-date">
+              <h3>14.3.2025</h3>
+              <p>
+                In inspirierenden Vorträgen & Praxis-Workshops teilen führende
+                Designer:innen & Designer ihre persönlichen Erfahrungen – von der
+                Entwicklung kreativer Horizonte bis hin zu zukunftsweisenden &
+                funktionalen Fragestellungen.
+              </p>
+            </div>
+
+            <ul class="program-schedule">
+              <li><span>09:00 Uhr</span> Ankommen</li>
+              <li><span>09:30 Uhr</span> Begrüßung des Designteams</li>
+              <li><span>10:00 Uhr</span> Vorträge</li>
+              <li><span>12:00 Uhr</span> Mittagessen</li>
+              <li><span>13:00 Uhr</span> Workshops</li>
+              <li><span>15:00 Uhr</span> Bühne frei: It’s Showtime</li>
+              <li><span>17:00 Uhr</span> Abschluss des Tages</li>
+            </ul>
+          </div>
+
+          <div class="program-day">
+            <div class="program-date">
+              <h3>15.3.2025</h3>
+              <p>
+                In inspirierenden Vorträgen & Praxis-Workshops teilen führende
+                Designer:innen & Designer ihre persönlichen Erfahrungen – von der
+                Entwicklung kreativer Horizonte bis hin zu zukunftsweisenden &
+                funktionalen Fragestellungen.
+              </p>
+            </div>
+
+            <ul class="program-schedule">
+              <li><span>09:00 Uhr</span> Ankommen</li>
+              <li><span>09:30 Uhr</span> Begrüßung</li>
+              <li><span>10:00 Uhr</span> Vorträge</li>
+              <li><span>12:00 Uhr</span> Mittagessen</li>
+              <li><span>13:00 Uhr</span> Workshops</li>
+              <li><span>15:00 Uhr</span> Bühne frei: It’s Showtime</li>
+              <li><span>16:30 Uhr</span> Abschluss des Designteams</li>
+            </ul>
+          </div>
+
+        </div>
+      </section>
+      <!-- Services Section -->
+      <section id="services" class="section services" aria-labelledby="services-heading">
+        <div class="container">
+          <h2 id="services-heading">Our Services</h2>
+
+          <ul class="features-grid services-grid">
+            <li>
+              <div class="feature-icon">
+                <i class="fas fa-code"></i>
+              </div>
+              <h3>Web Development</h3>
+              <p>Build fast, scalable, and responsive websites tailored to your needs.</p>
+            </li>
+
+            <li>
+              <div class="feature-icon">
+                <i class="fas fa-bullhorn"></i>
+              </div>
+              <h3>Digital Marketing</h3>
+              <p>Increase brand awareness and drive traffic with smart campaigns.</p>
+            </li>
+
+            <li>
+              <div class="feature-icon">
+                <i class="fas fa-paint-brush"></i>
+              </div>
+              <h3>Creative Design</h3>
+              <p>Stand out with stunning visuals, UX, and interface designs.</p>
+            </li>
+
+            <li>
+              <div class="feature-icon">
+                <i class="fas fa-shopping-cart"></i>
+              </div>
+              <h3>E-Commerce Solutions</h3>
+              <p>Launch and manage online stores with ease and reliability.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section id="cta" class="section cta" aria-labelledby="cta-heading">
+        <div class="container cta-inner">
+          <h2 id="cta-heading">Ready to launch?</h2>
+          <p>Start your free trial today — no credit card required.</p>
+          <a class="btn-primary large" href="#subscribe-form">Get started</a>
+        </div>
+      </section>
+        <a href="#top" class="floating-arrow">
+        <i class="fas fa-chevron-up"></i>
+        </a>
+    </main>
+
+
+
+<!-- Footer Section -->
+    <footer id="footer">
+        <div class="footer-content container">
+            <div class="logo">
+                <h1>brandname</h1> <!-- Logo im Footer -->
+              <!-- <img src="logo.svg" alt="Brandname Logo"> (So wird das SVG stattdessen eingebunden) -->
+                <p>Text of Brand that needs to be here.</p> <!-- Text direkt unter dem Logo im Footer -->
+                <div class="footer-social">
+                    <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+                    <a href="https://tiktok.com" target="_blank"><i class="fab fa-tiktok"></i> TikTok</a>
+                    <a href="https://youtube.com" target="_blank"><i class="fab fa-youtube"></i> YouTube</a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#support">Support</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#privacy">Privacy Policy</a></li>
+                    <li><a href="#terms">Terms & Conditions</a></li>
+                    <li><a href="#imprint">Imprint</a></li>
+                    <li><a href="#cookies">Cookie Settings</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="mailto:info@brandname.com">info@brandname.com</a></li>
+                    <li><a href="tel:+49123456789">+49 123 456789</a></li>
+                    <li class="address"><p>Strasse 123<br>12345 Stadt</p></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Brandname | Created by Xxx</p>
+        </div>
+    </footer>
+
+</body>
+</html>
